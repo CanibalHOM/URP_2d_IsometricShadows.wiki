@@ -1,5 +1,4 @@
-Change Light Type
-Light Type: Spot
+Light Type: Spot (Standart)
 
 ![изображение](https://github.com/CanibalHOM/URP_2d_IsometricShadows/assets/2188637/42d21d01-93de-491e-968a-ee0715fa9c58)
 
